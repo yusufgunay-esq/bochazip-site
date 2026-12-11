@@ -1,0 +1,21 @@
+# BochaZip
+
+> An archive tool for Windows 11 that shrinks the archive as it extracts. A 70 GB zip opens on a disk with 100 GB free, without room for a second copy. Opens ZIP, 7z, RAR, CAB, ISO, TAR, GZ, XZ, BZ2, ZST and more; creates ZIP, 7z and TAR.GZ. Offline, no telemetry, no ads.
+
+## Product
+
+- [BochaZip (English)](https://yusufgunay-esq.github.io/bochazip-site/)
+- [BochaZip (Türkçe)](https://yusufgunay-esq.github.io/bochazip-site/tr/)
+- [Microsoft Store listing](https://apps.microsoft.com/detail/9nf94330sr72)
+- [Privacy policy](https://yusufgunay-esq.github.io/bochazip-site/gizlilik/) (Turkish and English)
+
+## Facts
+
+- In-place extraction: each verified file is cut from the archive as it lands, so the archive and the extracted files never sit on disk at full size at the same time.
+- Supported in place: ZIP/ZIP64, split ZIP, TAR, TAR.GZ, TAR.XZ, TAR.ZST, multi-block 7z and non-solid RAR, when the archive and destination are on the same drive and the ZIP has no password.
+- A journal is written before any cut; every file is verified after writing; an interrupted job resumes or returns the archive to its intact state.
+- The space map shows free space, the room needed and the saving before the job starts.
+- No telemetry, account, ads or trackers. Files never leave the computer.
+- 7-day full trial, one-time purchase, no subscription. Price and regional availability are on the Microsoft Store listing.
+- Publisher: Günay Studio (GÜNAY), founded by Yusuf Günay, Türkiye.
+- Source code is private; this repository holds only the public product site.

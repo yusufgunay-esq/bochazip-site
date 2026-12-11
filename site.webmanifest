@@ -1,0 +1,17 @@
+{
+  "name": "BochaZip",
+  "short_name": "BochaZip",
+  "description": "A Windows 11 archive tool that shrinks the archive as it extracts.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#fafaf8",
+  "theme_color": "#fafaf8",
+  "icons": [
+    {
+      "src": "img/simge.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
