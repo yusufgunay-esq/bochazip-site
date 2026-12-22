@@ -15,6 +15,7 @@
 - Supported in place: ZIP/ZIP64, split ZIP, TAR, TAR.GZ, TAR.XZ, TAR.ZST, multi-block 7z and non-solid RAR, when the archive and destination are on the same drive and the ZIP has no password.
 - A journal is written before any cut; every file is verified after writing; an interrupted job resumes or returns the archive to its intact state.
 - The space map shows free space, the room needed and the saving before the job starts.
+- Terminal and AI agents (2.1 and later): the app installs a `bochazip` command (list, extract, create, test, hash; `--json` output) and an MCP server, `bochazip mcp`. Claude Code: `claude mcp add bochazip -- bochazip mcp`. Agents extract normally and the archive is kept.
 - No telemetry, account, ads or trackers. Files never leave the computer.
 - 7-day full trial, one-time purchase, no subscription. Price and regional availability are on the Microsoft Store listing.
 - Publisher: Günay Studio (GÜNAY), founded by Yusuf Günay, Türkiye.
